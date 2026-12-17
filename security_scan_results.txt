@@ -1,0 +1,5 @@
+Northgate static source scan | app.py
+LIMIT  L14: Development HTTP server; localhost only
+LIMIT  L27: Published fictional credentials; explicit demo setup only
+REVIEW L258: Broad exception boundary; confirm generic response and logging
+3 manual-review items; no automatic security certification.

@@ -1,0 +1,16 @@
+test_01_unauthenticated (__main__.SecurityTests.test_01_unauthenticated) ... ok
+test_02_role_and_ownership (__main__.SecurityTests.test_02_role_and_ownership) ... ok
+test_03_create_and_review (__main__.SecurityTests.test_03_create_and_review) ... ok
+test_04_validation (__main__.SecurityTests.test_04_validation) ... ok
+test_05_csrf (__main__.SecurityTests.test_05_csrf) ... ok
+test_06_injection_and_output_encoding (__main__.SecurityTests.test_06_injection_and_output_encoding) ... ok
+test_07_storage (__main__.SecurityTests.test_07_storage) ... ok
+test_08_session_and_headers (__main__.SecurityTests.test_08_session_and_headers) ... ok
+test_09_safe_exception (__main__.SecurityTests.test_09_safe_exception) ... ok
+test_10_login_throttling (__main__.SecurityTests.test_10_login_throttling) ... ok
+test_11_host_and_body_limits (__main__.SecurityTests.test_11_host_and_body_limits) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 2.742s
+
+OK
